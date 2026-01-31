@@ -11,6 +11,12 @@ resource "aws_vpc" "this" {
   }
 }
 
+# ADD INTERFACE CREATION
+
+# ADD PUBLIC IP ASSIGN
+
+# MAKE PUBLIC IP DYNAMIC, STATIC WILL BE AN ERROR
+
 # Internet Gateway = a door from my VPC to the public internet
 resource "aws_internet_gateway" "gw" {
 
